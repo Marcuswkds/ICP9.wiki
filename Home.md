@@ -87,8 +87,8 @@ Question 4 Model Loss.
 ![image](https://user-images.githubusercontent.com/72952948/111859157-cb65ee80-890c-11eb-8a74-7b88d27362b2.png)
 
 
-Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce8dc0bc-3a36-450c-8184-acea0055d7cd
+Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2363a305-abe0-4137-b098-acf100504019
 
 # Conclusion
 
-This week I was able to learn about how the number of dense layers can affect the accuracy score of a given source code. I also learned that normalizing the data using the StandardScaler () function will also affect the accuracy of a dataset positively. I learned the difference between machine learning and deep learning and why it is important that we use Deep Learning methods. 
+This week I was able to learn about how the number of dense layers can affect the accuracy score of a given source code. I also learning that scaling a dataset will help increase the accuracy and decrease the loss of a dataset.
