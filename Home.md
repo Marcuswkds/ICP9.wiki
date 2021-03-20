@@ -1,43 +1,91 @@
-In Class Programming for Deep Learning and its importance, how to build a neural network and the implementation of neural networks along with Keras modules. 
+In Class Programming for Neural Network, Backpropagation, Activation Function, Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
 
 Marcus Wong Ken Ji
 
-3/12/2021
+3/19/2021
 
-Description of ICP: Learning the importance of Deep Learning, how to build a neural network and the implementation of neural networks along with Keras modules. 
+Description of ICP: Learning about the composition of neural networks discussing their structure, backpropagation with cost and loss functions, and methods of optimization for neural networks. 
 
 # Question 1.
 
-I begin by running the basicOP.py to get the initial accuracy using just one hidden layer and obtained an accuracy score of 0.6822916865348816.Then, I modified the existing code by adding more dense layers to see how the accuracy would change. I added two more hidden layers with 30 and 40 nodes respectively and obtained an accuracy of 0.7239583134651184. I was able to observe that the accuracy improved when using more than one hidden layer.
+I began by importing the appropriate libraries and modules from Keras. Then, I modified the source code given by first adding hidden layers and using a history variable that would help me obtain the accuracy for the dataset. After running the program I was able to obtain an accuracy of 0.9819 and a loss value of 0.0924. Lastly I plotted the Accuracy graph and Loss graph in order to visualize the accuracy and loss for the dataset.
 
-basicOP code and accuracy score.
+Question 1 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/111019551-88909d80-8385-11eb-9335-a3b58ff7edf3.png)
-![image](https://user-images.githubusercontent.com/72952948/111019560-a100b800-8385-11eb-9165-3e535fd2ed51.png)
+![image](https://user-images.githubusercontent.com/72952948/111858690-d159d080-8908-11eb-8bbb-fa46b0df495f.png)
+![image](https://user-images.githubusercontent.com/72952948/111858710-f77f7080-8908-11eb-80dc-97c7e86bf840.png)
 
-Question 1 Code and Accuracy score.
+Question 1 Output
 
-![image](https://user-images.githubusercontent.com/72952948/111019585-c1c90d80-8385-11eb-924c-2a64d50b4e3f.png)
-![image](https://user-images.githubusercontent.com/72952948/111019595-d3121a00-8385-11eb-9cd4-051447c140d0.png)
+![image](https://user-images.githubusercontent.com/72952948/111858767-6e1c6e00-8909-11eb-9674-8cc41226cddc.png)
+
+Model Accuracy
+
+![image](https://user-images.githubusercontent.com/72952948/111858775-82f90180-8909-11eb-86f5-195f576cb1e5.png)
+
+Model Loss
+
+![image](https://user-images.githubusercontent.com/72952948/111858783-92784a80-8909-11eb-9bb8-3593971ca23d.png)
 
 # Question 2.
 
-For Question 2, I began by making the appropriate changes to the source code such as changing the data source to the breastcancer.csv dataset. Then, I removed the Unnamed:32 which contained null values and converted the dataset into numerical values in order to split it into the testing and training sets respectively. After that, I repeated most of the steps in question 1 and added the same amount of dense layers but changing the input dim to 30 and obtained an accuracy of 0.88111889362335.
+For Question 2, I repeated most of the steps in Question 1 such as adding hidden layers and also using the history variable to obtain the accuracy and loss for the dataset. In addition to that, I also plotted one of the test images from the dataset and used inferencing in the code to predict the value of the test image. I was able to obtain an accuracy of 0.9830 and a loss of 0.0953 and had accurately predicted the value of the test image as shown.
 
-Question 2 Code and Accuracy score.
+Question 2 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/111019789-fc7f7580-8386-11eb-8d5a-bc4262032302.png)
-![image](https://user-images.githubusercontent.com/72952948/111019807-1ae57100-8387-11eb-9aa0-35d3a4cc3334.png)
+![image](https://user-images.githubusercontent.com/72952948/111858908-8f318e80-890a-11eb-9da1-aa5f20ba7561.png)
+![image](https://user-images.githubusercontent.com/72952948/111858912-a40e2200-890a-11eb-9c31-b55aefddc37f.png)
+
+Question 2 Test Image.
+
+![image](https://user-images.githubusercontent.com/72952948/111858866-33670580-890a-11eb-93c1-0c8f5747234b.png)
+
+Question 2 Output and Test Image prediction.
+
+![image](https://user-images.githubusercontent.com/72952948/111858928-c2741d80-890a-11eb-998a-0e9f6ef91739.png)
 
 
-# Question 3
+# Question 3.
 
-For Question 3, I repeated most of the steps in Question 2 but I normalized the data using the StandardScaler() function to see how it would affect the accuracy score on the breastcancer.csv dataset. After normalizing the data, I obtained an accuracy score of 0.9580419659614563. I was able to observe that the accuracy improved after normalizing the data using the StandardScaler() function.
+For Question 3, I repeated most of the steps in Question 1 and 2 but I changed the number of hidden layers and also changed the activation to tanh and observed the changes to the result. By doing this I was able to obtain an accuracy of 0.9779 and a loss of 0.1110 which was very similar to Questions 1 and 2 but slightly lower.
 
-Question 3 Code and Accuracy Score.
+Question 3 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/111019927-ee7e2480-8387-11eb-8ab4-daaae01713b5.png)
-![image](https://user-images.githubusercontent.com/72952948/111019932-fdfd6d80-8387-11eb-9cd0-b0b2dc06760d.png)
+![image](https://user-images.githubusercontent.com/72952948/111858989-68278c80-890b-11eb-9b1c-7697831dada1.png)
+![image](https://user-images.githubusercontent.com/72952948/111858996-783f6c00-890b-11eb-8da7-ad555eb4bf33.png)
+
+Question 3 Output.
+
+![image](https://user-images.githubusercontent.com/72952948/111859015-a6bd4700-890b-11eb-909f-440ac98b6e50.png)
+
+Question 3 Model Accuracy.
+
+![image](https://user-images.githubusercontent.com/72952948/111859022-b3da3600-890b-11eb-9704-ed500ee563d8.png)
+
+Question 3 Model Loss.
+
+![image](https://user-images.githubusercontent.com/72952948/111859034-ceacaa80-890b-11eb-8ac0-5ea5a90b4cbd.png)
+
+# Question 4.
+For Question 4, all I did was repeat the steps taken in Questions 1,2 and 3 but made sure not scale any of the images to observe any changes to the performance. After omitting the scaling, I was able to obtain an accuracy of 0.9621 and a loss of 0.4061 which was significantly lower than the previous scores. I attribute the decrease in accuracy to not scaling the images.
+
+Question 4 Code.
+
+![image](https://user-images.githubusercontent.com/72952948/111859129-788c3700-890c-11eb-8579-454a7d337918.png)
+![image](https://user-images.githubusercontent.com/72952948/111859134-880b8000-890c-11eb-93e4-ca324b09d907.png)
+
+Question 4 Output.
+
+![image](https://user-images.githubusercontent.com/72952948/111859146-a96c6c00-890c-11eb-9fcb-483990c38b15.png)
+
+Question 4 Model Accuracy.
+
+![image](https://user-images.githubusercontent.com/72952948/111859153-b5f0c480-890c-11eb-803c-a44e4a2c0cbe.png)
+
+Question 4 Model Loss.
+
+![image](https://user-images.githubusercontent.com/72952948/111859157-cb65ee80-890c-11eb-8a74-7b88d27362b2.png)
+
 
 Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce8dc0bc-3a36-450c-8184-acea0055d7cd
 
